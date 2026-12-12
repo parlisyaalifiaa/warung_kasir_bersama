@@ -1,0 +1,66 @@
+{
+  "stok": {
+    "Nasi Ayam Geprek": 29,
+    "Nasi Kulit Ayam Krispi": 14,
+    "Nasi Ayam Katsu": 14,
+    "Nasi Ayam Bakar": 14,
+    "Nasi Ayam Celup Krispi": 24,
+    "Es Teh Manis": 49,
+    "Es Lemon Tea": 20,
+    "Es Jeruk": 19,
+    "Air Mineral": 39
+  },
+  "penjualan": [
+    {
+      "tanggal": "2026-12-12",
+      "waktu": "11:09",
+      "kasir": "Zahra",
+      "metode": "QRIS",
+      "items": {
+        "Nasi Ayam Geprek (Paha Atas, Sambal Matah)": {
+          "menu_dasar": "Nasi Ayam Geprek",
+          "jumlah": 1,
+          "harga": 17000
+        },
+        "Nasi Kulit Ayam Krispi (Sambal Bawang)": {
+          "menu_dasar": "Nasi Kulit Ayam Krispi",
+          "jumlah": 1,
+          "harga": 18000
+        },
+        "Nasi Ayam Katsu (Saus Lada Hitam)": {
+          "menu_dasar": "Nasi Ayam Katsu",
+          "jumlah": 1,
+          "harga": 15000
+        },
+        "Nasi Ayam Bakar (Paha Bawah)": {
+          "menu_dasar": "Nasi Ayam Bakar",
+          "jumlah": 1,
+          "harga": 20000
+        },
+        "Nasi Ayam Celup Krispi (Sayap, Saus Black Pepper)": {
+          "menu_dasar": "Nasi Ayam Celup Krispi",
+          "jumlah": 1,
+          "harga": 18000
+        },
+        "Es Teh Manis (Reguler)": {
+          "menu_dasar": "Es Teh Manis",
+          "jumlah": 1,
+          "harga": 5000
+        },
+        "Es Jeruk (Jumbo)": {
+          "menu_dasar": "Es Jeruk",
+          "jumlah": 1,
+          "harga": 10000
+        },
+        "Air Mineral": {
+          "menu_dasar": "Air Mineral",
+          "jumlah": 1,
+          "harga": 4000
+        }
+      },
+      "total": 107000
+    }
+  ],
+  "tambah_stok": [],
+  "riwayat_shift": []
+}
