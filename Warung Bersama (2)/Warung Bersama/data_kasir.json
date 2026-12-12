@@ -1,0 +1,63 @@
+{
+  "stok": {
+    "Nasi Ayam Geprek": 29,
+    "Nasi Kulit Ayam Krispi": 15,
+    "Nasi Ayam Katsu": 15,
+    "Nasi Ayam Bakar": 15,
+    "Nasi Ayam Celup Krispi": 24,
+    "Es Teh Manis": 49,
+    "Es Lemon Tea": 19,
+    "Es Jeruk": 20,
+    "Air Mineral": 40
+  },
+  "penjualan": [
+    {
+      "tanggal": "2026-12-12",
+      "waktu": "22:25",
+      "kasir": "Zahra",
+      "metode": "Tunai",
+      "items": {
+        "Nasi Ayam Geprek (Paha Atas, Sambal Matah)": {
+          "menu_dasar": "Nasi Ayam Geprek",
+          "jumlah": 1,
+          "harga": 17000
+        },
+        "Es Teh Manis (Jumbo)": {
+          "menu_dasar": "Es Teh Manis",
+          "jumlah": 1,
+          "harga": 7000
+        }
+      },
+      "total": 24000
+    },
+    {
+      "tanggal": "2026-12-12",
+      "waktu": "22:25",
+      "kasir": "Zahra",
+      "metode": "QRIS",
+      "items": {
+        "Es Lemon Tea (Reguler)": {
+          "menu_dasar": "Es Lemon Tea",
+          "jumlah": 1,
+          "harga": 7000
+        },
+        "Nasi Ayam Celup Krispi (Sayap, Saus Spicy)": {
+          "menu_dasar": "Nasi Ayam Celup Krispi",
+          "jumlah": 1,
+          "harga": 18000
+        }
+      },
+      "total": 25000
+    }
+  ],
+  "tambah_stok": [],
+  "riwayat_shift": [
+    {
+      "kasir": "Zahra",
+      "mulai": "2026-12-12 22:24",
+      "selesai": "2026-12-12 22:25",
+      "jumlah_transaksi": 2,
+      "total_omzet": 49000
+    }
+  ]
+}
